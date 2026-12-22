@@ -1,5 +1,10 @@
 # douyin-ai-commerce-skill
 
+**安装提示：** 仓库名为 `douyin-ai-ecommerce-skill`，但 SKILL.md 中的 Skill 名称是 `douyin-ai-commerce-skill`。下载解压或克隆后，请将包含 SKILL.md 的文件夹重命名为 `douyin-ai-commerce-skill`，再复制到客户端的 Skills 目录；保留 references 和 examples 的相对位置。
+
+**Installation note:** The repository is named `douyin-ai-ecommerce-skill`, while the skill name in SKILL.md is `douyin-ai-commerce-skill`. After downloading or cloning, rename the folder containing SKILL.md to `douyin-ai-commerce-skill` before copying it into your client's Skills directory. Keep references and examples alongside it.
+
+
 一套基于跨品类抖音爆量投放素材结构提炼的开源 **AI 带货脚本与分镜 Skill**，同时支持 **AI UGC 真人种草/演示带货** 与 **AI 短剧剧情带货**。
 
 把本 Skill 装进 **Codex / Claude Code / Antigravity** 等支持 Agent Skills 的工具后，只要输入 **「品名 + 价格带 + 核心卖点 + 形态（UGC / 短剧）」**，就能一次产出定位、三级卖点分层、3 个前 3 秒黄金钩子、秒级分镜脚本、合规排雷表，以及可直接喂给 **Kling 4.5 / Muse Video 2 / MAGI-2** 的分段视频提示词与验收清单。
@@ -76,7 +81,7 @@ douyin-ai-commerce-skill/
 
 ### Overview
 
-douyin-ai-ecommerce-skill is a Markdown-based Agent Skill for planning Douyin e-commerce scripts, storyboards and AI-video prompts. It supports AI UGC-style product demonstrations and AI short-drama formats. It is an instruction package, not a video generator or an automatic publishing tool; generation, editing and publication require separate tools and human review.
+douyin-ai-commerce-skill is a Markdown-based Agent Skill for planning Douyin e-commerce scripts, storyboards and AI-video prompts. It supports AI UGC-style product demonstrations and AI short-drama formats. It is an instruction package, not a video generator or an automatic publishing tool; generation, editing and publication require separate tools and human review.
 
 ### Contents
 
@@ -86,7 +91,7 @@ douyin-ai-ecommerce-skill is a Markdown-based Agent Skill for planning Douyin e-
 
 Download or clone the repository and keep the entire folder together. SKILL.md, references and examples must remain at the same relative paths. Copy the folder into the Skills directory used by your client, for example:
 
-For Codex, use `~/.codex/skills/douyin-ai-ecommerce-skill`. For Claude Code, use `~/.claude/skills/douyin-ai-ecommerce-skill`. For a general Agent Skills directory, use `~/.agents/skills/douyin-ai-ecommerce-skill`.
+For Codex, use `~/.codex/skills/douyin-ai-commerce-skill`. For Claude Code, use `~/.claude/skills/douyin-ai-commerce-skill`. For a general Agent Skills directory, use `~/.agents/skills/douyin-ai-commerce-skill`.
 
 Check your client's current documentation for its supported skill location and loading procedure. Access to a private repository also requires the appropriate GitHub permission.
 
@@ -94,7 +99,7 @@ Check your client's current documentation for its supported skill location and l
 
 Give the agent the product name, category, regular and promotional prices, up to 2–3 concrete selling points that can be demonstrated visually, and 1–2 common customer concerns. Choose AI UGC demonstration (suggested 25–45 seconds) or AI short drama (suggested 60–180 seconds), and optionally specify Kling 4.5, Muse Video 2 or MAGI-2. When information is missing, the skill asks for the two most important missing items first.
 
-Example: “Use douyin-ai-ecommerce-skill for [product and price]. Selling points: [1, 2]. Customer concern: [concern]. Format: [UGC demonstration or short drama]. First propose three opening hooks and a template; after I choose, prepare the full storyboard, compliance review and segmented video prompts.”
+Example: “Use douyin-ai-commerce-skill for [product and price]. Selling points: [1, 2]. Customer concern: [concern]. Format: [UGC demonstration or short drama]. First propose three opening hooks and a template; after I choose, prepare the full storyboard, compliance review and segmented video prompts.”
 
 ### Workflow and outputs
 
