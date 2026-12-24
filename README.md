@@ -1,9 +1,8 @@
 # douyin-ai-commerce-skill
 
-**安装提示：** 仓库名为 `douyin-ai-ecommerce-skill`，但 SKILL.md 中的 Skill 名称是 `douyin-ai-commerce-skill`。下载解压或克隆后，请将包含 SKILL.md 的文件夹重命名为 `douyin-ai-commerce-skill`，再复制到客户端的 Skills 目录；保留 references 和 examples 的相对位置。
+**安装提示：** 仓库名与 `SKILL.md` 中的 Skill 名称均为 `douyin-ai-commerce-skill`。下载解压后，请确保包含 SKILL.md 的文件夹名为 `douyin-ai-commerce-skill`（如带 `-main` 后缀，请去掉），再复制到客户端的 Skills 目录；保留 references 和 examples 的相对位置。
 
-**Installation note:** The repository is named `douyin-ai-ecommerce-skill`, while the skill name in SKILL.md is `douyin-ai-commerce-skill`. After downloading or cloning, rename the folder containing SKILL.md to `douyin-ai-commerce-skill` before copying it into your client's Skills directory. Keep references and examples alongside it.
-
+**Installation note:** The repository and the skill name in `SKILL.md` are both `douyin-ai-commerce-skill`. After downloading and extracting, ensure the folder containing SKILL.md is named `douyin-ai-commerce-skill` (remove a `-main` suffix if present) before copying it into your client's Skills directory. Keep references and examples alongside it.
 
 一套基于跨品类抖音爆量投放素材结构提炼的开源 **AI 带货脚本与分镜 Skill**，同时支持 **AI UGC 真人种草/演示带货** 与 **AI 短剧剧情带货**。
 
