@@ -1,0 +1,51 @@
+{
+  "project_name": "500ml轻量通勤保温杯_28s_AI_UGC示范",
+  "aspect_ratio": "9:16",
+  "notes": "正式 --execute 前，请把下方 example.com 占位图链接替换为你自己上传到图床/对象存储的真实角色表图与商品3图公网 URL。",
+  "shots": [
+    {
+      "id": "shot_01_hook",
+      "title": "0-4s 人物痛点钩子",
+      "duration_sec": 4,
+      "generate_audio": true,
+      "reference_images": [
+        "https://your-bucket.example.com/assets/character_sheet.png"
+      ],
+      "prompt": "9:16竖屏，真实手机日常拍摄质感，自然室内靠窗光，无过度磨皮滤镜。主角外貌发型与米色针织通勤衫严格参考角色表图。固定中景，主角坐在客厅桌面旁，略带无奈地皱眉拉开深灰色通勤双肩包，拎出一个笨重老式金属水杯放到桌边，自然看向镜头口播：真别再把大水杯往电脑包里塞了，漏一次赔一台本。禁止画面出现任何文字、字幕、水印、品牌logo或拼图白边，禁止手指变形与中途换脸。"
+    },
+    {
+      "id": "shot_02_leak_test",
+      "title": "4-12s 倒置防漏实测",
+      "duration_sec": 8,
+      "generate_audio": true,
+      "reference_images": [
+        "https://your-bucket.example.com/assets/character_sheet.png",
+        "https://your-bucket.example.com/assets/product_front.jpg",
+        "https://your-bucket.example.com/assets/product_hand.jpg"
+      ],
+      "prompt": "9:16竖屏，真实自然光桌面近景。主角严格参考角色表图，手持保温杯的外观比例与杯盖结构严格参考商品正面图和手持图。桌面平铺一张干爽纯白纸巾，主角单手拿起保温杯拧紧杯盖轻轻掂两下，随即180度倒置用力上下摇晃三下，把杯口稳稳按在纯白纸巾上停留1秒后提起，纸巾完全干爽无水渍。主角轻快口播：我现在包里只留这个轻的，关键你倒过来狠甩三下，放白纸巾上连个湿印都没有。禁止杯身融化变形、禁止出现乱码文字或液体渗漏。"
+    },
+    {
+      "id": "shot_03_detail",
+      "title": "12-20s 硅胶圈广口特写",
+      "duration_sec": 8,
+      "generate_audio": true,
+      "reference_images": [
+        "https://your-bucket.example.com/assets/product_detail.jpg"
+      ],
+      "prompt": "9:16竖屏，干净明亮自然光微距近景。保温杯杯口、杯盖内部密封硅胶圈与不锈钢内胆严格参考商品细节图。双手居中顺滑拧开杯盖，将杯盖内侧密封硅胶圈朝向镜头微微倾斜，另一只手指一下硅胶圈与宽敞杯口，再稳稳展示内胆反光质感。画外音：打开看杯盖这圈硅胶严实得很，杯口也够宽，平时放冰块、伸手进去洗都不费劲，内胆用的还是316L。禁止手部多指或穿模，禁止画面生成文字贴片。"
+    },
+    {
+      "id": "shot_04_closing",
+      "title": "20-28s 装包收尾促单",
+      "duration_sec": 8,
+      "generate_audio": true,
+      "reference_images": [
+        "https://your-bucket.example.com/assets/character_sheet.png",
+        "https://your-bucket.example.com/assets/product_front.jpg",
+        "https://your-bucket.example.com/assets/product_hand.jpg"
+      ],
+      "prompt": "9:16竖屏，真实客厅桌面自然光固定中景。主角严格参考角色表图，保温杯严格参考商品图。主角拧好杯盖，单手轻松把保温杯滑进双肩包侧袋并拉上拉链，轻松拎起包自然微笑对着镜头点头口播：像天天通勤带电脑或者给娃装包的，平时线下随便买一个都大几十上百，趁现在上新活动到手49，漏水还能包换，不放心直接试试。禁止出现价格牌文字、水印、拼图边与中途换脸。"
+    }
+  ]
+}
